@@ -1,0 +1,6 @@
+{
+  "name": "Scroll Frame Sequence",
+  "description": "Smooth scroll-driven image sequence animation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
